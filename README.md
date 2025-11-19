@@ -22,6 +22,3 @@ Or run the Streamlit UI app: `streamlit run app.py`
 ## Usage
 - Paste a user story and click generate to get Gherkin-style test scenarios.
 - Adjust `temperature` and `model` in the UI for more/less creative output.
-
-## License
-MIT — feel free to reuse and improve.
